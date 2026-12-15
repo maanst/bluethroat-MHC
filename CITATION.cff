@@ -1,0 +1,54 @@
+cff-version: 1.2.0
+message: >-
+  If you use these research scripts, cite the associated publication.
+title: "Bluethroat MHC research code"
+authors:
+  - family-names: Strand
+    given-names: "Marius André"
+  - family-names: Enevoldsen
+    given-names: "Emily L.G."
+  - family-names: Tørresen
+    given-names: "Ole K."
+  - family-names: Skage
+    given-names: Morten
+  - family-names: Ferrari
+    given-names: Giada
+  - family-names: Tooming-Klunderud
+    given-names: Ave
+  - family-names: Leder
+    given-names: Erica
+  - family-names: Lifjeld
+    given-names: "Jan T."
+  - family-names: Johnsen
+    given-names: Arild
+  - family-names: Jakobsen
+    given-names: "Kjetill Sigurd"
+preferred-citation:
+  type: article
+  title: >-
+    A chromosome-level genome assembly of the bluethroat (Luscinia s. svecica;
+    Linnaeus, 1758) uncovers the complex MHC region
+  authors:
+    - family-names: Strand
+      given-names: "Marius André"
+    - family-names: Enevoldsen
+      given-names: "Emily L.G."
+    - family-names: Tørresen
+      given-names: "Ole K."
+    - family-names: Skage
+      given-names: Morten
+    - family-names: Ferrari
+      given-names: Giada
+    - family-names: Tooming-Klunderud
+      given-names: Ave
+    - family-names: Leder
+      given-names: Erica
+    - family-names: Lifjeld
+      given-names: "Jan T."
+    - family-names: Johnsen
+      given-names: Arild
+    - family-names: Jakobsen
+      given-names: "Kjetill Sigurd"
+  journal: Journal of Heredity
+  year: 2026
+  doi: 10.1093/jhered/esag058
